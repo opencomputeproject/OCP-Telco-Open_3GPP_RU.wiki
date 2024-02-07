@@ -1,3 +1,16 @@
-==Welcome to the OCP Evenstar wiki!==
+==Welcome to the OCP Evenstar WIKI==
+Evenstar is a Worksteam within the [https://www.opencompute.org/projects/ocp-2021-strategic-initiatives OCP Strategic Initiatives Project].
 
-Coming Soon!
+===Leadership===
+* [mailto:brad.stimpson@bell.ca Bradford Stimpson]
+* [mailto:alberto.alonso@intel.com Alberto Alonso]
+* [mailto:tnadeau@lucidvision.com Thomas Nadeau]
+
+===Scope===
+* Coming Soon
+
+===Documents===
+* Coming Soon
+
+===Past Evenstar Events===
+* Coming Soon
