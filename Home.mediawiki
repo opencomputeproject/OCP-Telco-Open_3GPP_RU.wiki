@@ -1,18 +1,28 @@
 ==Welcome to the OCP Evenstar WIKI==
 Evenstar is a Worksteam within the [https://www.opencompute.org/projects/ocp-2021-strategic-initiatives OCP Strategic Initiatives Project].
 
+
 ===Leadership===
 * [mailto:brad.stimpson@bell.ca Bradford Stimpson]
 * [mailto:alberto.alonso@intel.com Alberto Alonso]
 * [mailto:tnadeau@lucidvision.com Thomas Nadeau]
 
+
 ===Scope===
 * Coming Soon
+
 
 ===Documents===
 * Coming Soon
 
+
 ===Past Evenstar Events===
+
+* [https://www.youtube.com/watch?v=TXaxgtJ3Hc4 May 10, 2024]
+* [https://www.youtube.com/watch?v=dMIC20llx9k May 7, 2024]
+* [https://www.youtube.com/watch?v=8IK7GJhDlC0 May 03, 2024]
+* [https://www.youtube.com/watch?v=WKuKVy7UXLw Apr 19, 2024]
+* [https://www.youtube.com/watch?v=eQspTsc8srE Apr 05, 2024]
 * [https://www.youtube.com/watch?v=lJL9RQ7RlHY Mar 22, 2024]
 * [https://www.youtube.com/watch?v=9KCyxmetTlw Mar 15, 2024]
 * [https://www.youtube.com/watch?v=aHIUq74M4sQ Feb 15, 2024]
