@@ -10,11 +10,14 @@ Evenstar is a Worksteam within the [https://www.opencompute.org/projects/ocp-202
 The Open Compute Project envisions a future where interoperability and supply chain issues are no longer a constraint, with open, modular, and interoperable radio units that when combined with the modular specification process forming a composable palette of solutions with commonality for wireless networks. By developing specifications for an open 5G/xG radio unit platform compatible with 3GPP standards and Open RAN specifications, OCP aims to unleash innovation, enable ecosystem growth and supply chain opportunity to reduce costs, and accelerate the deployment of next-generation wireless technologies. This vision encompasses an end to end open development pipeline, starting with open design across multiple domains like hardware and software, and embracing continuous integration standardization to enable a robust chain with multiple stakeholders bringing best in class software solutions, test/measurement, manufacturing, regulatory and interoperability testing through deployment and ongoing support.
 
 ===Documents===
+* Market vision: https://www.opencompute.org/blog/embracing-the-private-network-market-momentum
 * LFC-OCP-OAI Alignment Update: https://wiki.magmacore.org/plugins/servlet/mobile?contentId=71106590#content/view/71106590
 * Agendas: https://docs.google.com/document/d/1-PtijUu2VB-ziJNBcrUY2w4rM2qvExLLJtqbZlHRV3c/edit?usp=sharing
 
 ===Past Evenstar Events===
 
+* [https://www.youtube.com/watch?v=cTVrKQP6PNA Oct 04, 2024]
+* [https://www.youtube.com/watch?v=J8ppSVR5vmU Sep 13, 2024]
 * [https://www.youtube.com/watch?v=5zQGRjd1nEU Aug 30, 2024]
 * [https://www.youtube.com/watch?v=9x0hPFTCfGE Aug 06, 2024]
 * [https://www.youtube.com/watch?v=9VoC3ToMG40 Jul 26, 2024]
